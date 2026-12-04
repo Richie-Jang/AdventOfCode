@@ -1,0 +1,18 @@
+{
+    "value": {
+        "wrapped": [
+            "ref:v0:240056ff:D:\\projectsrc\\adventofcode\\2025\\.bsp\\out\\mill-build\\generatedScriptSources.dest\\wrapped"
+        ],
+        "support": [
+            "ref:v0:cad5a4d4:D:\\projectsrc\\adventofcode\\2025\\.bsp\\out\\mill-build\\generatedScriptSources.dest\\support"
+        ],
+        "resources": [
+            "ref:v0:ef47036d:D:\\projectsrc\\adventofcode\\2025\\.bsp\\out\\mill-build\\generatedScriptSources.dest\\resources"
+        ]
+    },
+    "valueHash": 682424837,
+    "inputsHash": 350691763,
+    "millVersion": "1.1.2",
+    "millJvmVersion": "26",
+    "classLoaderSigHash": -1983333004
+}

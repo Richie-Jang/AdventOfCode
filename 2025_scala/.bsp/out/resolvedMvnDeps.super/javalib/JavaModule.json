@@ -1,0 +1,18 @@
+{
+    "value": [
+        "qref:v1:6c3ce8db:C:\\Users\\richi\\AppData\\Local\\Coursier\\cache\\v1\\https\\repo1.maven.org\\maven2\\org\\scala-lang\\scala-library\\3.8.1\\scala-library-3.8.1.jar",
+        "qref:v1:59f78ffd:C:\\Users\\richi\\AppData\\Local\\Coursier\\cache\\v1\\https\\repo1.maven.org\\maven2\\com\\lihaoyi\\scalatags_3\\0.13.1\\scalatags_3-0.13.1.jar",
+        "qref:v1:1a56200e:C:\\Users\\richi\\AppData\\Local\\Coursier\\cache\\v1\\https\\repo1.maven.org\\maven2\\com\\lihaoyi\\mainargs_3\\0.7.8\\mainargs_3-0.7.8.jar",
+        "qref:v1:09ef1698:C:\\Users\\richi\\AppData\\Local\\Coursier\\cache\\v1\\https\\repo1.maven.org\\maven2\\com\\softwaremill\\ox\\core_3\\1.0.4\\core_3-1.0.4.jar",
+        "qref:v1:a9f7a2f1:C:\\Users\\richi\\AppData\\Local\\Coursier\\cache\\v1\\https\\repo1.maven.org\\maven2\\com\\lihaoyi\\sourcecode_3\\0.4.0\\sourcecode_3-0.4.0.jar",
+        "qref:v1:06dd0bcd:C:\\Users\\richi\\AppData\\Local\\Coursier\\cache\\v1\\https\\repo1.maven.org\\maven2\\com\\lihaoyi\\geny_3\\1.1.0\\geny_3-1.1.0.jar",
+        "qref:v1:0eee41d1:C:\\Users\\richi\\AppData\\Local\\Coursier\\cache\\v1\\https\\repo1.maven.org\\maven2\\org\\scala-lang\\scala3-library_3\\3.3.7\\scala3-library_3-3.3.7.jar",
+        "qref:v1:e7c6eec8:C:\\Users\\richi\\AppData\\Local\\Coursier\\cache\\v1\\https\\repo1.maven.org\\maven2\\org\\scala-lang\\modules\\scala-collection-compat_3\\2.12.0\\scala-collection-compat_3-2.12.0.jar",
+        "qref:v1:c813f66b:C:\\Users\\richi\\AppData\\Local\\Coursier\\cache\\v1\\https\\repo1.maven.org\\maven2\\com\\softwaremill\\jox\\channels\\1.1.1\\channels-1.1.1.jar"
+    ],
+    "valueHash": 1716697430,
+    "inputsHash": 2122592733,
+    "millVersion": "1.1.2",
+    "millJvmVersion": "26",
+    "classLoaderSigHash": -175165649
+}

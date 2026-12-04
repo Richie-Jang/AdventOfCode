@@ -1,0 +1,41 @@
+{
+  "Task.Anon@34eea9(mill.javalib.bsp.BspJavaModule#bspBuildTargetScalacOptions)": {
+    "allScalacOptions": {
+      "mandatoryScalacOptions": {},
+      "enablePluginScalacOptions": {
+        "mill.javalib.CoursierConfigModule/coursierEnv": {},
+        "repositories": {},
+        "platformSuffix": {},
+        "scalaOrganization": {},
+        "checkGradleModules": {},
+        "scalacPluginMvnDeps": {}
+      },
+      "scalacOptions": {
+        "scalacOptions.super.scalalib.ScalaModule": {}
+      }
+    },
+    "resolvedMvnDeps": {
+      "scalaVersion": {},
+      "resolvedMvnDeps.super.javalib.JavaModule": {
+        "resolvedDepsWarnNonPlatform": {},
+        "mvnDeps": {},
+        "mandatoryMvnDeps": {
+          "mandatoryMvnDeps.super.meta.BootstrapRootModule": {}
+        },
+        "compileMvnDeps": {},
+        "runMvnDeps": {
+          "cliImports": {}
+        },
+        "bomMvnDeps": {},
+        "depManagement": {},
+        "transitiveCoursierProjects": {},
+        "artifactTypes": {}
+      }
+    },
+    "localCompileClasspath": {
+      "unmanagedClasspath": {},
+      "unmanagedClasspathExistenceCheck": {},
+      "compileResources": {}
+    }
+  }
+}

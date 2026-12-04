@@ -1,0 +1,37 @@
+{
+    "value": {
+        "runClasspath": [
+            "file:///C:/Users/richi/AppData/Local/Coursier/cache/v1/https/repo1.maven.org/maven2/org/scala-lang/scala-library/3.8.1/scala-library-3.8.1.jar",
+            "file:///C:/Users/richi/AppData/Local/Coursier/cache/v1/https/repo1.maven.org/maven2/com/lihaoyi/scalatags_3/0.13.1/scalatags_3-0.13.1.jar",
+            "file:///C:/Users/richi/AppData/Local/Coursier/cache/v1/https/repo1.maven.org/maven2/com/lihaoyi/mainargs_3/0.7.8/mainargs_3-0.7.8.jar",
+            "file:///C:/Users/richi/AppData/Local/Coursier/cache/v1/https/repo1.maven.org/maven2/com/softwaremill/ox/core_3/1.0.4/core_3-1.0.4.jar",
+            "file:///C:/Users/richi/AppData/Local/Coursier/cache/v1/https/repo1.maven.org/maven2/com/lihaoyi/sourcecode_3/0.4.0/sourcecode_3-0.4.0.jar",
+            "file:///C:/Users/richi/AppData/Local/Coursier/cache/v1/https/repo1.maven.org/maven2/com/lihaoyi/geny_3/1.1.0/geny_3-1.1.0.jar",
+            "file:///C:/Users/richi/AppData/Local/Coursier/cache/v1/https/repo1.maven.org/maven2/org/scala-lang/scala3-library_3/3.3.7/scala3-library_3-3.3.7.jar",
+            "file:///C:/Users/richi/AppData/Local/Coursier/cache/v1/https/repo1.maven.org/maven2/org/scala-lang/modules/scala-collection-compat_3/2.12.0/scala-collection-compat_3-2.12.0.jar",
+            "file:///C:/Users/richi/AppData/Local/Coursier/cache/v1/https/repo1.maven.org/maven2/com/softwaremill/jox/channels/1.1.1/channels-1.1.1.jar",
+            "file:///D:/projectsrc/adventofcode/2025/compile-resources",
+            "file:///D:/projectsrc/adventofcode/2025/resources/",
+            "file:///D:/projectsrc/adventofcode/2025/.bsp/out/compile.dest/classes/"
+        ],
+        "forkArgs": [],
+        "forkWorkingDir": "file:///D:/projectsrc/adventofcode/2025/",
+        "forkEnv": {
+            "PATH": "C:\\OpenJDKs\\jdk-25.0.2+10\\bin;D:\\msys64\\mingw64\\bin;D:\\msys64\\usr\\local\\bin;D:\\msys64\\usr\\bin;D:\\msys64\\usr\\bin;C:\\Windows\\System32;C:\\Windows;C:\\Windows\\System32\\Wbem;C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\;D:\\msys64\\usr\\bin\\site_perl;D:\\msys64\\usr\\bin\\vendor_perl;D:\\msys64\\usr\\bin\\core_perl;D:\\development\\git\\bin;D:\\development\\zig;D:\\development\\v;C:\\OpenJDKs\\jdk-25.0.2+10\\bin;D:\\development\\go\\bin;C:\\users\\richi\\appData\\local\\Programs\\Microsoft VS Code\\bin;C:\\Users\\richi\\AppData\\Local\\Coursier\\data\\bin;D:\\development\\golibs\\bin;D:\\development\\utils;D:\\development\\zig;D:\\development\\v;C:\\users\\richi\\.config\\v-analyzer\\bin;C:\\users\\richi\\AppData\\Local\\Microsoft\\WindowsApps;D:\\development\\helix;C:\\users\\richi\\.julia\\juliaup\\julia-1.12.4+0.x64.w64.mingw32\\bin;D:\\development\\LLVM\\bin;C:\\users\\richi\\AppData\\Local\\Programs\\Intellij IDEA\\bin;D:\\development\\zed;.;D:\\development\\odin",
+            "MILL_WORKSPACE_ROOT": "D:\\projectsrc\\adventofcode\\2025"
+        },
+        "mainClass": null,
+        "localMainClasses": [
+            "day01.part1",
+            "day01.part2",
+            "day02.solve_day02",
+            "day03.day03_solve",
+            "day04.day04_solve"
+        ]
+    },
+    "valueHash": -1950081097,
+    "inputsHash": 202588761,
+    "millVersion": "1.1.2",
+    "millJvmVersion": "25.0.2",
+    "classLoaderSigHash": -175165649
+}

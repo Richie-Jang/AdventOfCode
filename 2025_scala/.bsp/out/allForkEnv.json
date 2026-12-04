@@ -1,0 +1,11 @@
+{
+    "value": {
+        "PATH": "C:\\OpenJDKs\\jdk-25.0.2+10\\bin;D:\\msys64\\mingw64\\bin;D:\\msys64\\usr\\local\\bin;D:\\msys64\\usr\\bin;D:\\msys64\\usr\\bin;C:\\Windows\\System32;C:\\Windows;C:\\Windows\\System32\\Wbem;C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\;D:\\msys64\\usr\\bin\\site_perl;D:\\msys64\\usr\\bin\\vendor_perl;D:\\msys64\\usr\\bin\\core_perl;D:\\development\\git\\bin;D:\\development\\zig;D:\\development\\v;C:\\OpenJDKs\\jdk-25.0.2+10\\bin;D:\\development\\go\\bin;C:\\users\\richi\\appData\\local\\Programs\\Microsoft VS Code\\bin;C:\\Users\\richi\\AppData\\Local\\Coursier\\data\\bin;D:\\development\\golibs\\bin;D:\\development\\utils;D:\\development\\zig;D:\\development\\v;C:\\users\\richi\\.config\\v-analyzer\\bin;C:\\users\\richi\\AppData\\Local\\Microsoft\\WindowsApps;D:\\development\\helix;C:\\users\\richi\\.julia\\juliaup\\julia-1.12.4+0.x64.w64.mingw32\\bin;D:\\development\\LLVM\\bin;C:\\users\\richi\\AppData\\Local\\Programs\\Intellij IDEA\\bin;D:\\development\\zed;.;D:\\development\\odin",
+        "MILL_WORKSPACE_ROOT": "D:\\projectsrc\\adventofcode\\2025"
+    },
+    "valueHash": 1420572075,
+    "inputsHash": -99770779,
+    "millVersion": "1.1.2",
+    "millJvmVersion": "25.0.2",
+    "classLoaderSigHash": -175165649
+}

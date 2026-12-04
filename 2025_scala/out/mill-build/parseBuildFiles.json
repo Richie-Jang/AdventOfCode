@@ -1,0 +1,19 @@
+{
+    "value": {
+        "seenScripts": [
+            [
+                "D:\\projectsrc\\adventofcode\\2025\\test\\package.mill.yaml",
+                "extends: [build.ScalaTests, TestModule.Utest]\nmvnDeps:\n- com.lihaoyi::utest:0.9.1"
+            ],
+            [
+                "D:\\projectsrc\\adventofcode\\2025\\build.mill.yaml",
+                "extends: ScalaModule\nscalaVersion: 3.8.1\nmill-jvm-version: system\nmvnDeps:\n- com.lihaoyi::scalatags:0.13.1\n- com.lihaoyi::mainargs:0.7.8\n- com.softwaremill.ox::core:1.0.4"
+            ]
+        ]
+    },
+    "valueHash": 1616836648,
+    "inputsHash": 1892781930,
+    "millVersion": "1.1.2",
+    "millJvmVersion": "25.0.2",
+    "classLoaderSigHash": -1983333004
+}

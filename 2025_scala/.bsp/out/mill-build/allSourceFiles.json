@@ -1,0 +1,14 @@
+{
+    "value": [
+        "ref:v0:e9b85fa4:D:\\projectsrc\\adventofcode\\2025\\.bsp\\out\\mill-build\\generatedScriptSources.dest\\support\\build_\\BuildFileImpl.scala",
+        "ref:v0:cd113ad5:D:\\projectsrc\\adventofcode\\2025\\.bsp\\out\\mill-build\\generatedScriptSources.dest\\support\\build_\\MillMiscInfo.scala",
+        "ref:v0:90168eb0:D:\\projectsrc\\adventofcode\\2025\\.bsp\\out\\mill-build\\generatedScriptSources.dest\\support\\build_\\test\\MillMiscInfo.scala",
+        "ref:v0:93b3ff2c:D:\\projectsrc\\adventofcode\\2025\\.bsp\\out\\mill-build\\generatedScriptSources.dest\\wrapped\\build_\\build.mill",
+        "ref:v0:fc325733:D:\\projectsrc\\adventofcode\\2025\\.bsp\\out\\mill-build\\generatedScriptSources.dest\\wrapped\\build_\\test\\package.mill"
+    ],
+    "valueHash": -309087560,
+    "inputsHash": 183138475,
+    "millVersion": "1.1.2",
+    "millJvmVersion": "26",
+    "classLoaderSigHash": -1983333004
+}

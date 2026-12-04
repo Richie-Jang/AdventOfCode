@@ -1,0 +1,10 @@
+{
+    "value": [
+        "com.lihaoyi::mill-core-eval:1.1.2"
+    ],
+    "valueHash": 1540165841,
+    "inputsHash": 231802532,
+    "millVersion": "1.1.2",
+    "millJvmVersion": "26",
+    "classLoaderSigHash": -1983333004
+}

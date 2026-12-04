@@ -1,0 +1,38 @@
+[
+  {
+    "label": "test.sources",
+    "millis": 82,
+    "valueHashChanged": false,
+    "inputsHash": 386722092,
+    "previousInputsHash": -769798608
+  },
+  {
+    "label": "sources",
+    "millis": 82,
+    "valueHashChanged": false,
+    "inputsHash": -2110902399,
+    "previousInputsHash": 2111022661
+  },
+  {
+    "label": "test.resources.super.JavaModule",
+    "millis": 5,
+    "valueHashChanged": false,
+    "inputsHash": 2146545436,
+    "previousInputsHash": 520680352
+  },
+  {
+    "label": "resources",
+    "millis": 10,
+    "valueHashChanged": false,
+    "inputsHash": 327905520,
+    "previousInputsHash": -1767040232
+  },
+  {
+    "label": "resolve",
+    "millis": 41,
+    "cached": false,
+    "valueHashChanged": false,
+    "inputsHash": -2018035811,
+    "previousInputsHash": -2018035811
+  }
+]

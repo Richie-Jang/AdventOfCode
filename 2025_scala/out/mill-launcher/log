@@ -1,0 +1,244 @@
+2026-02-22T12:24:10Z launchOrConnectToServer: mill.client.lock.Locks@7dc7006d
+2026-02-22T12:24:10Z Acquiring the launcher lock: PidLock{@2e2713dc, path='d:\projectsrc\adventofcode\2025\out\mill-daemon\launcherLock'}
+2026-02-22T12:24:10Z launchOrConnectToServer attempt
+2026-02-22T12:24:10Z Checking if the daemon lock is available: PidLock{@73d62f2a, path='d:\projectsrc\adventofcode\2025\out\mill-daemon\daemonLock'}
+2026-02-22T12:24:10Z The daemon lock is available, starting the server.
+2026-02-22T12:24:10Z The server has started: OsProcess(3736)
+2026-02-22T12:24:10Z Waiting for the server to take the daemon lock: PidLock{@73d62f2a, path='d:\projectsrc\adventofcode\2025\out\mill-daemon\daemonLock'}
+2026-02-22T12:24:25Z The server OsProcess(3736) has taken the daemon lock: PidLock{@73d62f2a, path='d:\projectsrc\adventofcode\2025\out\mill-daemon\daemonLock'}
+2026-02-22T12:24:25Z Reading server port: d:\projectsrc\adventofcode\2025\out\mill-daemon
+2026-02-22T12:24:25Z java.lang.Exception: server launch failed (timeout was 10000ms)
+	at mill.client.ServerLauncher$.retryWithTimeout$$anonfun$1(ServerLauncher.scala:192)
+	at scala.Option.getOrElse(Option.scala:203)
+	at mill.client.ServerLauncher$.retryWithTimeout(ServerLauncher.scala:193)
+	at mill.client.ServerLauncher$.launchOrConnectToServer(ServerLauncher.scala:128)
+	at mill.launcher.MillServerLauncher.run(MillServerLauncher.scala:47)
+	at mill.launcher.MillLauncherMain$.main0(MillLauncherMain.scala:105)
+	at mill.launcher.MillLauncherMain$.main(MillLauncherMain.scala:18)
+	at mill.launcher.MillLauncherMain.main(MillLauncherMain.scala)
+Caused by: java.nio.file.NoSuchFileException: d:\projectsrc\adventofcode\2025\out\mill-daemon\socketPort
+	at java.base@23.0.1/sun.nio.fs.WindowsFileSystemProvider.newByteChannel(WindowsFileSystemProvider.java:234)
+	at java.base@23.0.1/java.nio.file.Files.newByteChannel(Files.java:380)
+	at java.base@23.0.1/java.nio.file.Files.newByteChannel(Files.java:432)
+	at java.base@23.0.1/java.nio.file.spi.FileSystemProvider.newInputStream(FileSystemProvider.java:420)
+	at java.base@23.0.1/java.nio.file.Files.newInputStream(Files.java:160)
+	at os.Path.getInputStream(Path.scala:628)
+	at os.read$inputStream$.apply(ReadWriteOps.scala:251)
+	at os.read$bytes$.apply(ReadWriteOps.scala:286)
+	at os.read$.apply(ReadWriteOps.scala:234)
+	at os.read$.apply(ReadWriteOps.scala:232)
+	at mill.client.ServerLauncher$.connectToServer(ServerLauncher.scala:160)
+	at mill.client.ServerLauncher$.launchOrConnectToServer$$anonfun$2(ServerLauncher.scala:140)
+	at mill.client.ServerLauncher$.retryWithTimeout(ServerLauncher.scala:181)
+	... 5 more
+
+2026-02-22T12:24:56Z launchOrConnectToServer: mill.client.lock.Locks@60de0b41
+2026-02-22T12:24:56Z Acquiring the launcher lock: PidLock{@953df5a, path='d:\projectsrc\adventofcode\2025\out\mill-daemon\launcherLock'}
+2026-02-22T12:24:56Z launchOrConnectToServer attempt
+2026-02-22T12:24:56Z Checking if the daemon lock is available: PidLock{@5a149bc5, path='d:\projectsrc\adventofcode\2025\out\mill-daemon\daemonLock'}
+2026-02-22T12:24:56Z The daemon lock is not available, there is already a server running.
+2026-02-22T12:24:56Z Trying to read the process ID of a running daemon from d:\projectsrc\adventofcode\2025\out\mill-daemon\processId
+2026-02-22T12:24:56Z Read PID: 3736
+2026-02-22T12:24:56Z Reading server port: d:\projectsrc\adventofcode\2025\out\mill-daemon
+2026-02-22T12:24:56Z Read server port
+2026-02-22T12:24:56Z Connecting: 2675
+2026-02-22T12:24:56Z runWithConnection (RPC): Launched(2675,Some(Socket[addr=localhost/127.0.0.1,port=2675,localport=2677]),OsProcess(3736))
+2026-02-22T12:24:58Z runWithConnection exit code: 0
+2026-02-22T12:25:17Z launchOrConnectToServer: mill.client.lock.Locks@790ebcdc
+2026-02-22T12:25:17Z Acquiring the launcher lock: PidLock{@4aa684e3, path='d:\projectsrc\adventofcode\2025\out\mill-daemon\launcherLock'}
+2026-02-22T12:25:17Z launchOrConnectToServer attempt
+2026-02-22T12:25:17Z Checking if the daemon lock is available: PidLock{@436ce3a7, path='d:\projectsrc\adventofcode\2025\out\mill-daemon\daemonLock'}
+2026-02-22T12:25:17Z The daemon lock is not available, there is already a server running.
+2026-02-22T12:25:17Z Trying to read the process ID of a running daemon from d:\projectsrc\adventofcode\2025\out\mill-daemon\processId
+2026-02-22T12:25:17Z Read PID: 3736
+2026-02-22T12:25:17Z Reading server port: d:\projectsrc\adventofcode\2025\out\mill-daemon
+2026-02-22T12:25:17Z Read server port
+2026-02-22T12:25:17Z Connecting: 2675
+2026-02-22T12:25:17Z runWithConnection (RPC): Launched(2675,Some(Socket[addr=localhost/127.0.0.1,port=2675,localport=2678]),OsProcess(3736))
+2026-02-22T12:25:18Z runWithConnection exit code: 0
+2026-02-22T12:28:10Z launchOrConnectToServer: mill.client.lock.Locks@2460b5e8
+2026-02-22T12:28:10Z Acquiring the launcher lock: PidLock{@2dce3f0c, path='d:\projectsrc\adventofcode\2025\out\mill-daemon\launcherLock'}
+2026-02-22T12:28:10Z Java version changed (C:\Users\richi\AppData\Local\Coursier\cache\arc\https\cdn.azul.com\zulu\bin\zulu21.46.19-ca-jdk21.0.9-win_x64.zip\zulu21.46.19-ca-jdk21.0.9-win_x64 -> )
+2026-02-22T12:28:10Z Terminating old daemon due to config mismatch: DaemonConfig(1.1.2,C:\Users\richi\AppData\Local\Coursier\cache\arc\https\cdn.azul.com\zulu\bin\zulu21.46.19-ca-jdk21.0.9-win_x64.zip\zulu21.46.19-ca-jdk21.0.9-win_x64,List(),List()) -> DaemonConfig(1.1.2,,List(),List())
+2026-02-22T12:28:10Z Old daemon terminated
+2026-02-22T12:28:10Z launchOrConnectToServer attempt
+2026-02-22T12:28:10Z Checking if the daemon lock is available: PidLock{@3a583517, path='d:\projectsrc\adventofcode\2025\out\mill-daemon\daemonLock'}
+2026-02-22T12:28:10Z The daemon lock is available, starting the server.
+2026-02-22T12:28:10Z The server has started: OsProcess(13888)
+2026-02-22T12:28:10Z Waiting for the server to take the daemon lock: PidLock{@3a583517, path='d:\projectsrc\adventofcode\2025\out\mill-daemon\daemonLock'}
+2026-02-22T12:28:12Z The server OsProcess(13888) has taken the daemon lock: PidLock{@3a583517, path='d:\projectsrc\adventofcode\2025\out\mill-daemon\daemonLock'}
+2026-02-22T12:28:12Z Reading server port: d:\projectsrc\adventofcode\2025\out\mill-daemon
+2026-02-22T12:28:12Z launchOrConnectToServer attempt
+2026-02-22T12:28:12Z Checking if the daemon lock is available: PidLock{@3a583517, path='d:\projectsrc\adventofcode\2025\out\mill-daemon\daemonLock'}
+2026-02-22T12:28:12Z The daemon lock is not available, there is already a server running.
+2026-02-22T12:28:12Z Trying to read the process ID of a running daemon from d:\projectsrc\adventofcode\2025\out\mill-daemon\processId
+2026-02-22T12:28:12Z Read PID: 13888
+2026-02-22T12:28:12Z Reading server port: d:\projectsrc\adventofcode\2025\out\mill-daemon
+2026-02-22T12:28:12Z Read server port
+2026-02-22T12:28:12Z Connecting: 2143
+2026-02-22T12:28:12Z runWithConnection (RPC): Launched(2143,Some(Socket[addr=localhost/127.0.0.1,port=2143,localport=2144]),OsProcess(13888))
+2026-02-22T12:28:38Z runWithConnection exit code: 0
+2026-02-22T12:40:07Z launchOrConnectToServer: mill.client.lock.Locks@32f4b652
+2026-02-22T12:40:07Z Acquiring the launcher lock: PidLock{@4c15aa7e, path='d:\projectsrc\adventofcode\2025\out\mill-daemon\launcherLock'}
+2026-02-22T12:40:07Z launchOrConnectToServer attempt
+2026-02-22T12:40:07Z Checking if the daemon lock is available: PidLock{@6799f0d6, path='d:\projectsrc\adventofcode\2025\out\mill-daemon\daemonLock'}
+2026-02-22T12:40:07Z The daemon lock is not available, there is already a server running.
+2026-02-22T12:40:07Z Trying to read the process ID of a running daemon from d:\projectsrc\adventofcode\2025\out\mill-daemon\processId
+2026-02-22T12:40:07Z Read PID: 13888
+2026-02-22T12:40:07Z Reading server port: d:\projectsrc\adventofcode\2025\out\mill-daemon
+2026-02-22T12:40:07Z Read server port
+2026-02-22T12:40:07Z Connecting: 2143
+2026-02-22T12:40:07Z runWithConnection (RPC): Launched(2143,Some(Socket[addr=localhost/127.0.0.1,port=2143,localport=11549]),OsProcess(13888))
+2026-02-22T12:40:07Z runWithConnection exit code: 1
+2026-02-22T12:40:15Z launchOrConnectToServer: mill.client.lock.Locks@165be527
+2026-02-22T12:40:15Z Acquiring the launcher lock: PidLock{@710b48e5, path='d:\projectsrc\adventofcode\2025\out\mill-daemon\launcherLock'}
+2026-02-22T12:40:15Z launchOrConnectToServer attempt
+2026-02-22T12:40:15Z Checking if the daemon lock is available: PidLock{@5e0346f3, path='d:\projectsrc\adventofcode\2025\out\mill-daemon\daemonLock'}
+2026-02-22T12:40:15Z The daemon lock is not available, there is already a server running.
+2026-02-22T12:40:15Z Trying to read the process ID of a running daemon from d:\projectsrc\adventofcode\2025\out\mill-daemon\processId
+2026-02-22T12:40:15Z Read PID: 13888
+2026-02-22T12:40:15Z Reading server port: d:\projectsrc\adventofcode\2025\out\mill-daemon
+2026-02-22T12:40:15Z Read server port
+2026-02-22T12:40:15Z Connecting: 2143
+2026-02-22T12:40:15Z runWithConnection (RPC): Launched(2143,Some(Socket[addr=localhost/127.0.0.1,port=2143,localport=11550]),OsProcess(13888))
+2026-02-22T12:40:15Z runWithConnection exit code: 0
+2026-02-22T12:41:23Z launchOrConnectToServer: mill.client.lock.Locks@68bbabe7
+2026-02-22T12:41:23Z Acquiring the launcher lock: PidLock{@573e4cb9, path='d:\projectsrc\adventofcode\2025\out\mill-daemon\launcherLock'}
+2026-02-22T12:41:23Z launchOrConnectToServer attempt
+2026-02-22T12:41:23Z Checking if the daemon lock is available: PidLock{@398bad62, path='d:\projectsrc\adventofcode\2025\out\mill-daemon\daemonLock'}
+2026-02-22T12:41:23Z The daemon lock is not available, there is already a server running.
+2026-02-22T12:41:23Z Trying to read the process ID of a running daemon from d:\projectsrc\adventofcode\2025\out\mill-daemon\processId
+2026-02-22T12:41:23Z Read PID: 13888
+2026-02-22T12:41:23Z Reading server port: d:\projectsrc\adventofcode\2025\out\mill-daemon
+2026-02-22T12:41:23Z Read server port
+2026-02-22T12:41:23Z Connecting: 2143
+2026-02-22T12:41:23Z runWithConnection (RPC): Launched(2143,Some(Socket[addr=localhost/127.0.0.1,port=2143,localport=11551]),OsProcess(13888))
+2026-02-22T12:41:23Z runWithConnection exit code: 0
+2026-02-22T12:42:57Z launchOrConnectToServer: mill.client.lock.Locks@4b2b3117
+2026-02-22T12:42:57Z Acquiring the launcher lock: PidLock{@54c69a54, path='D:\projectsrc\adventofcode\2025\out\mill-daemon\launcherLock'}
+2026-02-22T12:42:57Z launchOrConnectToServer attempt
+2026-02-22T12:42:57Z Checking if the daemon lock is available: PidLock{@361df2f7, path='D:\projectsrc\adventofcode\2025\out\mill-daemon\daemonLock'}
+2026-02-22T12:42:57Z The daemon lock is not available, there is already a server running.
+2026-02-22T12:42:57Z Trying to read the process ID of a running daemon from D:\projectsrc\adventofcode\2025\out\mill-daemon\processId
+2026-02-22T12:42:57Z Read PID: 13888
+2026-02-22T12:42:57Z Reading server port: D:\projectsrc\adventofcode\2025\out\mill-daemon
+2026-02-22T12:42:57Z Read server port
+2026-02-22T12:42:57Z Connecting: 2143
+2026-02-22T12:42:57Z runWithConnection (RPC): Launched(2143,Some(Socket[addr=localhost/127.0.0.1,port=2143,localport=4471]),OsProcess(13888))
+2026-02-22T12:42:57Z runWithConnection exit code: 0
+2026-02-22T12:43:08Z launchOrConnectToServer: mill.client.lock.Locks@7003d8f9
+2026-02-22T12:43:08Z Acquiring the launcher lock: PidLock{@2a809ec8, path='D:\projectsrc\adventofcode\2025\out\mill-daemon\launcherLock'}
+2026-02-22T12:43:08Z launchOrConnectToServer attempt
+2026-02-22T12:43:08Z Checking if the daemon lock is available: PidLock{@62a0be0a, path='D:\projectsrc\adventofcode\2025\out\mill-daemon\daemonLock'}
+2026-02-22T12:43:08Z The daemon lock is not available, there is already a server running.
+2026-02-22T12:43:08Z Trying to read the process ID of a running daemon from D:\projectsrc\adventofcode\2025\out\mill-daemon\processId
+2026-02-22T12:43:08Z Read PID: 13888
+2026-02-22T12:43:08Z Reading server port: D:\projectsrc\adventofcode\2025\out\mill-daemon
+2026-02-22T12:43:08Z Read server port
+2026-02-22T12:43:08Z Connecting: 2143
+2026-02-22T12:43:08Z runWithConnection (RPC): Launched(2143,Some(Socket[addr=localhost/127.0.0.1,port=2143,localport=4482]),OsProcess(13888))
+2026-02-22T12:43:08Z runWithConnection exit code: 0
+2026-02-22T12:48:56Z launchOrConnectToServer: mill.client.lock.Locks@fa40424
+2026-02-22T12:48:56Z Acquiring the launcher lock: PidLock{@f61280, path='d:\projectsrc\adventofcode\2025\out\mill-daemon\launcherLock'}
+2026-02-22T12:48:56Z launchOrConnectToServer attempt
+2026-02-22T12:48:56Z Checking if the daemon lock is available: PidLock{@511fb9fa, path='d:\projectsrc\adventofcode\2025\out\mill-daemon\daemonLock'}
+2026-02-22T12:48:56Z The daemon lock is not available, there is already a server running.
+2026-02-22T12:48:56Z Trying to read the process ID of a running daemon from d:\projectsrc\adventofcode\2025\out\mill-daemon\processId
+2026-02-22T12:48:56Z Read PID: 13888
+2026-02-22T12:48:56Z Reading server port: d:\projectsrc\adventofcode\2025\out\mill-daemon
+2026-02-22T12:48:56Z Read server port
+2026-02-22T12:48:56Z Connecting: 2143
+2026-02-22T12:48:56Z runWithConnection (RPC): Launched(2143,Some(Socket[addr=localhost/127.0.0.1,port=2143,localport=12157]),OsProcess(13888))
+2026-02-22T12:48:56Z runWithConnection exit code: 0
+2026-03-02T14:59:58Z launchOrConnectToServer: mill.client.lock.Locks@14c5ba2f
+2026-03-02T14:59:58Z Acquiring the launcher lock: PidLock{@77e90f61, path='D:\projectsrc\adventofcode\2025\out\mill-daemon\launcherLock'}
+2026-03-02T14:59:58Z launchOrConnectToServer attempt
+2026-03-02T14:59:58Z Checking if the daemon lock is available: PidLock{@1ad8391f, path='D:\projectsrc\adventofcode\2025\out\mill-daemon\daemonLock'}
+2026-03-02T14:59:58Z The daemon lock is available, starting the server.
+2026-03-02T14:59:59Z The server has started: OsProcess(17588)
+2026-03-02T14:59:59Z Waiting for the server to take the daemon lock: PidLock{@1ad8391f, path='D:\projectsrc\adventofcode\2025\out\mill-daemon\daemonLock'}
+2026-03-02T15:00:10Z The server OsProcess(17588) has taken the daemon lock: PidLock{@1ad8391f, path='D:\projectsrc\adventofcode\2025\out\mill-daemon\daemonLock'}
+2026-03-02T15:00:10Z Reading server port: D:\projectsrc\adventofcode\2025\out\mill-daemon
+2026-03-02T15:00:10Z java.lang.Exception: server launch failed (timeout was 10000ms)
+	at mill.client.ServerLauncher$.retryWithTimeout$$anonfun$1(ServerLauncher.scala:192)
+	at scala.Option.getOrElse(Option.scala:203)
+	at mill.client.ServerLauncher$.retryWithTimeout(ServerLauncher.scala:193)
+	at mill.client.ServerLauncher$.launchOrConnectToServer(ServerLauncher.scala:128)
+	at mill.launcher.MillServerLauncher.run(MillServerLauncher.scala:47)
+	at mill.launcher.MillLauncherMain$.main0(MillLauncherMain.scala:105)
+	at mill.launcher.MillLauncherMain$.main(MillLauncherMain.scala:18)
+	at mill.launcher.MillLauncherMain.main(MillLauncherMain.scala)
+Caused by: java.nio.file.NoSuchFileException: D:\projectsrc\adventofcode\2025\out\mill-daemon\socketPort
+	at java.base@23.0.1/sun.nio.fs.WindowsFileSystemProvider.newByteChannel(WindowsFileSystemProvider.java:234)
+	at java.base@23.0.1/java.nio.file.Files.newByteChannel(Files.java:380)
+	at java.base@23.0.1/java.nio.file.Files.newByteChannel(Files.java:432)
+	at java.base@23.0.1/java.nio.file.spi.FileSystemProvider.newInputStream(FileSystemProvider.java:420)
+	at java.base@23.0.1/java.nio.file.Files.newInputStream(Files.java:160)
+	at os.Path.getInputStream(Path.scala:628)
+	at os.read$inputStream$.apply(ReadWriteOps.scala:251)
+	at os.read$bytes$.apply(ReadWriteOps.scala:286)
+	at os.read$.apply(ReadWriteOps.scala:234)
+	at os.read$.apply(ReadWriteOps.scala:232)
+	at mill.client.ServerLauncher$.connectToServer(ServerLauncher.scala:160)
+	at mill.client.ServerLauncher$.launchOrConnectToServer$$anonfun$2(ServerLauncher.scala:140)
+	at mill.client.ServerLauncher$.retryWithTimeout(ServerLauncher.scala:181)
+	... 5 more
+
+2026-03-02T15:01:15Z launchOrConnectToServer: mill.client.lock.Locks@5d33f866
+2026-03-02T15:01:15Z Acquiring the launcher lock: PidLock{@26523499, path='D:\projectsrc\adventofcode\2025\out\mill-daemon\launcherLock'}
+2026-03-02T15:01:15Z launchOrConnectToServer attempt
+2026-03-02T15:01:15Z Checking if the daemon lock is available: PidLock{@501525e8, path='D:\projectsrc\adventofcode\2025\out\mill-daemon\daemonLock'}
+2026-03-02T15:01:15Z The daemon lock is not available, there is already a server running.
+2026-03-02T15:01:15Z Trying to read the process ID of a running daemon from D:\projectsrc\adventofcode\2025\out\mill-daemon\processId
+2026-03-02T15:01:15Z Read PID: 17588
+2026-03-02T15:01:15Z Reading server port: D:\projectsrc\adventofcode\2025\out\mill-daemon
+2026-03-02T15:01:15Z Read server port
+2026-03-02T15:01:15Z Connecting: 6862
+2026-03-02T15:01:15Z runWithConnection (RPC): Launched(6862,Some(Socket[addr=localhost/127.0.0.1,port=6862,localport=13336]),OsProcess(17588))
+2026-03-02T15:01:34Z runWithConnection exit code: 0
+2026-03-02T15:03:21Z launchOrConnectToServer: mill.client.lock.Locks@14ab971a
+2026-03-02T15:03:21Z Acquiring the launcher lock: PidLock{@153cd0eb, path='D:\projectsrc\adventofcode\2025\out\mill-daemon\launcherLock'}
+2026-03-02T15:03:21Z launchOrConnectToServer attempt
+2026-03-02T15:03:21Z Checking if the daemon lock is available: PidLock{@36c790ca, path='D:\projectsrc\adventofcode\2025\out\mill-daemon\daemonLock'}
+2026-03-02T15:03:21Z The daemon lock is not available, there is already a server running.
+2026-03-02T15:03:21Z Trying to read the process ID of a running daemon from D:\projectsrc\adventofcode\2025\out\mill-daemon\processId
+2026-03-02T15:03:21Z Read PID: 17588
+2026-03-02T15:03:21Z Reading server port: D:\projectsrc\adventofcode\2025\out\mill-daemon
+2026-03-02T15:03:21Z Read server port
+2026-03-02T15:03:21Z Connecting: 6862
+2026-03-02T15:03:21Z runWithConnection (RPC): Launched(6862,Some(Socket[addr=localhost/127.0.0.1,port=6862,localport=14996]),OsProcess(17588))
+2026-03-02T15:03:21Z runWithConnection exit code: 0
+2026-04-06T07:23:48Z launchOrConnectToServer: mill.client.lock.Locks@6a6c586f
+2026-04-06T07:23:48Z Acquiring the launcher lock: PidLock{@237ee1df, path='D:\projectsrc\adventofcode\2025\out\mill-daemon\launcherLock'}
+2026-04-06T07:23:48Z launchOrConnectToServer attempt
+2026-04-06T07:23:48Z Checking if the daemon lock is available: PidLock{@65dfc826, path='D:\projectsrc\adventofcode\2025\out\mill-daemon\daemonLock'}
+2026-04-06T07:23:48Z The daemon lock is available, starting the server.
+2026-04-06T07:23:48Z The server has started: OsProcess(13128)
+2026-04-06T07:23:48Z Waiting for the server to take the daemon lock: PidLock{@65dfc826, path='D:\projectsrc\adventofcode\2025\out\mill-daemon\daemonLock'}
+2026-04-06T07:24:04Z The server OsProcess(13128) has taken the daemon lock: PidLock{@65dfc826, path='D:\projectsrc\adventofcode\2025\out\mill-daemon\daemonLock'}
+2026-04-06T07:24:04Z Reading server port: D:\projectsrc\adventofcode\2025\out\mill-daemon
+2026-04-06T07:24:04Z java.lang.Exception: server launch failed (timeout was 10000ms)
+	at mill.client.ServerLauncher$.retryWithTimeout$$anonfun$1(ServerLauncher.scala:192)
+	at scala.Option.getOrElse(Option.scala:203)
+	at mill.client.ServerLauncher$.retryWithTimeout(ServerLauncher.scala:193)
+	at mill.client.ServerLauncher$.launchOrConnectToServer(ServerLauncher.scala:128)
+	at mill.launcher.MillServerLauncher.run(MillServerLauncher.scala:47)
+	at mill.launcher.MillLauncherMain$.main0(MillLauncherMain.scala:105)
+	at mill.launcher.MillLauncherMain$.main(MillLauncherMain.scala:18)
+	at mill.launcher.MillLauncherMain.main(MillLauncherMain.scala)
+Caused by: java.nio.file.NoSuchFileException: D:\projectsrc\adventofcode\2025\out\mill-daemon\socketPort
+	at java.base@23.0.1/sun.nio.fs.WindowsFileSystemProvider.newByteChannel(WindowsFileSystemProvider.java:234)
+	at java.base@23.0.1/java.nio.file.Files.newByteChannel(Files.java:380)
+	at java.base@23.0.1/java.nio.file.Files.newByteChannel(Files.java:432)
+	at java.base@23.0.1/java.nio.file.spi.FileSystemProvider.newInputStream(FileSystemProvider.java:420)
+	at java.base@23.0.1/java.nio.file.Files.newInputStream(Files.java:160)
+	at os.Path.getInputStream(Path.scala:628)
+	at os.read$inputStream$.apply(ReadWriteOps.scala:251)
+	at os.read$bytes$.apply(ReadWriteOps.scala:286)
+	at os.read$.apply(ReadWriteOps.scala:234)
+	at os.read$.apply(ReadWriteOps.scala:232)
+	at mill.client.ServerLauncher$.connectToServer(ServerLauncher.scala:160)
+	at mill.client.ServerLauncher$.launchOrConnectToServer$$anonfun$2(ServerLauncher.scala:140)
+	at mill.client.ServerLauncher$.retryWithTimeout(ServerLauncher.scala:181)
+	... 5 more
+

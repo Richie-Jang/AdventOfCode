@@ -1,0 +1,12 @@
+{
+    "value": {
+        "worker": "mill.javalib.classgraph.ClassgraphWorkerModule/classgraphWorker",
+        "toString": "mill.javalib.classgraph.impl.ClassgraphWorkerImpl@f9b61a79",
+        "inputsHash": -1679444014
+    },
+    "valueHash": -1679444014,
+    "inputsHash": -1679444014,
+    "millVersion": "1.1.2",
+    "millJvmVersion": "25.0.2",
+    "classLoaderSigHash": -175165649
+}

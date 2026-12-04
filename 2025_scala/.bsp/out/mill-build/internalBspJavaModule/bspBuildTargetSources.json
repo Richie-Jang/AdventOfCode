@@ -1,0 +1,18 @@
+{
+    "value": {
+        "sources": [
+            "file:///D:/projectsrc/adventofcode/2025/build.mill.yaml",
+            "file:///D:/projectsrc/adventofcode/2025/test/package.mill.yaml",
+            "file:///D:/projectsrc/adventofcode/2025/mill-build/src"
+        ],
+        "generatedSources": [
+            "file:///D:/projectsrc/adventofcode/2025/.bsp/out/mill-build/generatedScriptSources.dest/support/",
+            "file:///D:/projectsrc/adventofcode/2025/.bsp/out/mill-build/compileGeneratedSources.dest/"
+        ]
+    },
+    "valueHash": 1516363671,
+    "inputsHash": -1205004617,
+    "millVersion": "1.1.2",
+    "millJvmVersion": "26",
+    "classLoaderSigHash": -1983333004
+}

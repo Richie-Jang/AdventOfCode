@@ -1,0 +1,10 @@
+{
+    "value": [
+        "ref:v0:c984eca8:D:\\projectsrc\\adventofcode\\2025\\mill-build\\compile-resources"
+    ],
+    "valueHash": -549212399,
+    "inputsHash": 1844258605,
+    "millVersion": "1.1.2",
+    "millJvmVersion": "25.0.2",
+    "classLoaderSigHash": -1983333004
+}

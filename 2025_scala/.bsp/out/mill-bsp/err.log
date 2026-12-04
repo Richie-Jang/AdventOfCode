@@ -1,0 +1,95 @@
+bsp] Trying to load BSP server...
+bsp] BSP server started
+1-buildInitialize] Entered buildInitialize
+1-buildInitialize] buildInitialize took 10 msec
+2-onBuildInitialized] Build initialized
+3-workspaceReload] Entered workspaceReload
+3-workspaceReload] workspaceReload took 2 msec
+4-workspaceBuildTargets] Entered workspaceBuildTargets
+bsp-watch] Watching for changes to 7 paths and 6 other values...
+4-workspaceBuildTargets] Evaluating 2 tasks
+4-workspaceBuildTargets] Done
+4-workspaceBuildTargets] Evaluating 1 task
+4-workspaceBuildTargets] Done
+4-workspaceBuildTargets] workspaceBuildTargets took 218 msec
+5-sources] Entered buildTargetSources
+5-sources] Evaluating 2 tasks
+5-sources] Done
+5-sources] Evaluating 1 task
+5-sources] Done
+5-sources] buildTargetSources took 52 msec
+6-dependencySources] Entered buildTargetDependencySources
+6-dependencySources] Evaluating 2 tasks
+6-dependencySources] Done
+6-dependencySources] Evaluating 1 task
+6-dependencySources] Done
+6-dependencySources] buildTargetDependencySources took 785 msec
+7-resources] Entered buildTargetResources
+7-resources] Evaluating 2 tasks
+7-resources] Done
+7-resources] Evaluating 1 task
+7-resources] Done
+7-resources] buildTargetResources took 40 msec
+8-outputPaths] Entered buildTargetOutputPaths
+8-outputPaths] buildTargetOutputPaths took 6 msec
+9-scalacOptions] Entered buildTargetScalacOptions
+9-scalacOptions] Evaluating 2 tasks
+9-scalacOptions] Done
+9-scalacOptions] Evaluating 1 task
+9-scalacOptions] Done
+9-scalacOptions] buildTargetScalacOptions took 578 msec
+10-compile] Entered buildTargetCompile
+10-compile] Evaluating 1 task
+10-compile] Done
+10-compile] buildTargetCompile took 369 msec
+7월 05, 2026 7:34:11 오후 org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+경고: Unmatched cancel notification for request id 1
+11-buildShutdown] Entered buildShutdown
+12-onBuildExit] Entered onBuildExit
+BSP shutdown asked by client, exiting
+Exiting BSP runner loop
+ildTargetCompile
+13-compile] Evaluating 1 task
+13-compile] Done
+13-compile] buildTargetCompile took 157 msec
+4월 06, 2026 4:26:00 오후 org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+경고: Unmatched cancel notification for request id 1
+14-buildShutdown] Entered buildShutdown
+15-onBuildExit] Entered onBuildExit
+BSP shutdown asked by client, exiting
+Exiting BSP runner loop
+ildTargetJvmRunEnvironment took 1473 msec
+14-compile] Entered buildTargetCompile
+14-compile] Evaluating 1 task
+14-compile] Done
+14-compile] buildTargetCompile took 1007 msec
+15-compile] Entered buildTargetCompile
+15-compile] Evaluating 1 task
+15-compile] Done
+15-compile] buildTargetCompile took 142 msec
+16-compile] Entered buildTargetCompile
+16-compile] Evaluating 1 task
+16-compile] Done
+16-compile] buildTargetCompile took 31 msec
+17-compile] Entered buildTargetCompile
+17-compile] Evaluating 1 task
+17-compile] Done
+17-compile] buildTargetCompile took 48 msec
+18-compile] Entered buildTargetCompile
+18-compile] Evaluating 1 task
+18-compile] Done
+18-compile] buildTargetCompile took 584 msec
+19-compile] Entered buildTargetCompile
+19-compile] Evaluating 1 task
+19-compile] Done
+19-compile] buildTargetCompile took 40 msec
+20-compile] Entered buildTargetCompile
+20-compile] Evaluating 1 task
+20-compile] Done
+20-compile] buildTargetCompile took 45 msec
+2월 22, 2026 9:48:22 오후 org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+경고: Unmatched cancel notification for request id 1
+21-buildShutdown] Entered buildShutdown
+22-onBuildExit] Entered onBuildExit
+BSP shutdown asked by client, exiting
+Exiting BSP runner loop

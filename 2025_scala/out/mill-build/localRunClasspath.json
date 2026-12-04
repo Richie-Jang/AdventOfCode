@@ -1,0 +1,12 @@
+{
+    "value": [
+        "ref:v0:c984eca8:D:\\projectsrc\\adventofcode\\2025\\mill-build\\resources",
+        "ref:v0:ef47036d:D:\\projectsrc\\adventofcode\\2025\\out\\mill-build\\generatedScriptSources.dest\\resources",
+        "ref:v0:2d6523fd:D:\\projectsrc\\adventofcode\\2025\\out\\mill-build\\compile.dest\\transformed-classes"
+    ],
+    "valueHash": 867190338,
+    "inputsHash": 1191674396,
+    "millVersion": "1.1.2",
+    "millJvmVersion": "25.0.2",
+    "classLoaderSigHash": -1983333004
+}

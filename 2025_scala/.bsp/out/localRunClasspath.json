@@ -1,0 +1,11 @@
+{
+    "value": [
+        "ref:v0:a86630a8:D:\\projectsrc\\adventofcode\\2025\\resources",
+        "ref:v0:c24ab52a:D:\\projectsrc\\adventofcode\\2025\\.bsp\\out\\compile.dest\\classes"
+    ],
+    "valueHash": 41534370,
+    "inputsHash": -1558633186,
+    "millVersion": "1.1.2",
+    "millJvmVersion": "25.0.2",
+    "classLoaderSigHash": -175165649
+}

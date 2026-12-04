@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<module external.linked.project.id="file:///D:/projectsrc/adventofcode/2025" external.linked.project.path="D:\projectsrc\adventofcode\2025" external.root.project.path="$MODULE_DIR$/../.." external.system.id="BSP" type="JAVA_MODULE" version="4">
+  <component name="NewModuleRootManager" LANGUAGE_LEVEL="JDK_26">
+    <output url="file://$MODULE_DIR$/../../.bsp/out/bspBuildTargetCompileMerged.dest" />
+    <exclude-output />
+    <content url="file://$MODULE_DIR$/../..">
+      <sourceFolder url="file://$MODULE_DIR$/../../.bsp/out/compileGeneratedSources.dest" isTestSource="false" generated="true" />
+      <sourceFolder url="file://$MODULE_DIR$/../../resources" type="java-resource" />
+      <sourceFolder url="file://$MODULE_DIR$/../../src" isTestSource="false" />
+      <excludeFolder url="file://$MODULE_DIR$/../../.bloop" />
+      <excludeFolder url="file://$MODULE_DIR$/../../.bsp" />
+      <excludeFolder url="file://$MODULE_DIR$/../../.classpath" />
+      <excludeFolder url="file://$MODULE_DIR$/.." />
+      <excludeFolder url="file://$MODULE_DIR$/../../.project" />
+      <excludeFolder url="file://$MODULE_DIR$/../../.settings" />
+      <excludeFolder url="file://$MODULE_DIR$/../../out" />
+    </content>
+    <orderEntry type="jdk" jdkName="BSP_zulu26.28.63" jdkType="JavaSDK" />
+    <orderEntry type="sourceFolder" forTests="false" />
+    <orderEntry type="library" name="BSP: scala-sdk-3.8.1" level="project" />
+    <orderEntry type="library" name="BSP: channels-1.1.1" level="project" />
+    <orderEntry type="library" name="BSP: core_3-1.0.4" level="project" />
+    <orderEntry type="library" name="BSP: geny_3-1.1.0" level="project" />
+    <orderEntry type="library" name="BSP: mainargs_3-0.7.8" level="project" />
+    <orderEntry type="module-library">
+      <library name="BSP: root-module dependencies">
+        <CLASSES>
+          <root url="file://$MODULE_DIR$/../../compile-resources" />
+        </CLASSES>
+        <JAVADOC />
+        <SOURCES>
+          <root url="jar://$USER_HOME$/AppData/Local/Coursier/cache/v1/https/repo1.maven.org/maven2/org/scala-lang/scala3-library_3/3.3.7/scala3-library_3-3.3.7-sources.jar!/" />
+        </SOURCES>
+      </library>
+    </orderEntry>
+    <orderEntry type="library" name="BSP: scala-collection-compat_3-2.12.0" level="project" />
+    <orderEntry type="library" name="BSP: scala-library-3.8.1" level="project" />
+    <orderEntry type="library" name="BSP: scalatags_3-0.13.1" level="project" />
+    <orderEntry type="library" name="BSP: sourcecode_3-0.4.0" level="project" />
+  </component>
+</module>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ScalaCompilerConfiguration">
+    <profile name="bsp 1" modules="mill-build_">
+      <option name="deprecationWarnings" value="true" />
+      <parameters>
+        <parameter value="-Wconf:msg=will be encoded on the classpath:silent" />
+      </parameters>
+      <plugins>
+        <plugin path="C:\Users\richi\AppData\Local\Coursier\cache\v1\https\repo1.maven.org\maven2\com\lihaoyi\scalac-mill-moduledefs-plugin_3.8.1\0.13.1\scalac-mill-moduledefs-plugin_3.8.1-0.13.1.jar" />
+        <plugin path="C:\Users\richi\AppData\Local\Coursier\cache\v1\https\repo1.maven.org\maven2\com\lihaoyi\mill-runner-autooverride-plugin_3.8.1\1.1.2\mill-runner-autooverride-plugin_3.8.1-1.1.2.jar" />
+      </plugins>
+    </profile>
+    <profile name="bsp 2" modules="root-module,test" />
+  </component>
+</project>

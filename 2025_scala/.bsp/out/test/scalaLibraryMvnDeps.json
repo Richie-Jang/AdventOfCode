@@ -1,0 +1,10 @@
+{
+    "value": [
+        "org.scala-lang:scala-library:3.8.1"
+    ],
+    "valueHash": -608358835,
+    "inputsHash": 1256120372,
+    "millVersion": "1.1.2",
+    "millJvmVersion": "26",
+    "classLoaderSigHash": -175165649
+}

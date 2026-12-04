@@ -1,0 +1,15 @@
+{
+    "value": {
+        "sources": [
+            "file:///D:/projectsrc/adventofcode/2025/src/"
+        ],
+        "generatedSources": [
+            "file:///D:/projectsrc/adventofcode/2025/.bsp/out/compileGeneratedSources.dest/"
+        ]
+    },
+    "valueHash": 408401605,
+    "inputsHash": 671175128,
+    "millVersion": "1.1.2",
+    "millJvmVersion": "26",
+    "classLoaderSigHash": -175165649
+}

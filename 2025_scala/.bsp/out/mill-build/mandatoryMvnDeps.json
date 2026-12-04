@@ -1,0 +1,11 @@
+{
+    "value": [
+        "com.lihaoyi::mill-libs:1.1.2",
+        "com.lihaoyi::mill-runner-autooverride-api:1.1.2"
+    ],
+    "valueHash": 1907291422,
+    "inputsHash": -1685873768,
+    "millVersion": "1.1.2",
+    "millJvmVersion": "26",
+    "classLoaderSigHash": -1983333004
+}

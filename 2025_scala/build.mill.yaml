@@ -1,0 +1,7 @@
+extends: ScalaModule
+scalaVersion: 3.8.1
+mill-jvm-version: system
+mvnDeps:
+- com.lihaoyi::scalatags:0.13.1
+- com.lihaoyi::mainargs:0.7.8
+- com.softwaremill.ox::core:1.0.4

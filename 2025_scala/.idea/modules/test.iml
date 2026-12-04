@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<module external.linked.project.id="file:///D:/projectsrc/adventofcode/2025/test" external.linked.project.path="D:\projectsrc\adventofcode\2025" external.root.project.path="$MODULE_DIR$/../.." external.system.id="BSP" type="JAVA_MODULE" version="4">
+  <component name="NewModuleRootManager" LANGUAGE_LEVEL="JDK_26">
+    <output-test url="file://$MODULE_DIR$/../../.bsp/out/test/bspBuildTargetCompileMerged.dest" />
+    <exclude-output />
+    <content url="file://$MODULE_DIR$/../../.bsp/out/test/compileGeneratedSources.dest">
+      <sourceFolder url="file://$MODULE_DIR$/../../.bsp/out/test/compileGeneratedSources.dest" isTestSource="true" generated="true" />
+    </content>
+    <content url="file://$MODULE_DIR$/../../test">
+      <sourceFolder url="file://$MODULE_DIR$/../../test/src" isTestSource="true" />
+    </content>
+    <orderEntry type="jdk" jdkName="BSP_zulu26.28.63" jdkType="JavaSDK" />
+    <orderEntry type="sourceFolder" forTests="false" />
+    <orderEntry type="library" name="BSP: scala-sdk-3.8.1" level="project" />
+    <orderEntry type="module" module-name="root-module" exported="" scope="TEST" />
+    <orderEntry type="library" scope="TEST" name="BSP: channels-1.1.1" level="project" />
+    <orderEntry type="library" scope="TEST" name="BSP: core_3-1.0.4" level="project" />
+    <orderEntry type="library" scope="TEST" name="BSP: geny_3-1.1.0" level="project" />
+    <orderEntry type="library" scope="TEST" name="BSP: mainargs_3-0.7.8" level="project" />
+    <orderEntry type="library" scope="TEST" name="BSP: scala-collection-compat_3-2.13.0" level="project" />
+    <orderEntry type="library" scope="TEST" name="BSP: scala-library-3.8.1" level="project" />
+    <orderEntry type="library" scope="TEST" name="BSP: scalatags_3-0.13.1" level="project" />
+    <orderEntry type="library" scope="TEST" name="BSP: sourcecode_3-0.4.3-M5" level="project" />
+    <orderEntry type="module-library">
+      <library name="BSP: test dependencies">
+        <CLASSES />
+        <JAVADOC />
+        <SOURCES />
+      </library>
+    </orderEntry>
+    <orderEntry type="module-library" scope="TEST">
+      <library name="BSP: test test dependencies">
+        <CLASSES>
+          <root url="file://$MODULE_DIR$/../../compile-resources" />
+          <root url="file://$MODULE_DIR$/../../test/compile-resources" />
+        </CLASSES>
+        <JAVADOC />
+        <SOURCES>
+          <root url="jar://$USER_HOME$/AppData/Local/Coursier/cache/v1/https/repo1.maven.org/maven2/org/scala-lang/scala3-library_3/3.3.7/scala3-library_3-3.3.7-sources.jar!/" />
+        </SOURCES>
+      </library>
+    </orderEntry>
+    <orderEntry type="library" scope="TEST" name="BSP: test-interface-1.0" level="project" />
+    <orderEntry type="library" scope="TEST" name="BSP: utest_3-0.9.1" level="project" />
+  </component>
+</module>

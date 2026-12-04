@@ -1,0 +1,12 @@
+{
+    "value": {
+        "worker": "mill.javalib.JvmWorkerModule/internalWorkerClassLoader",
+        "toString": "mill.api.daemon.MillURLClassLoader@62a10fe9",
+        "inputsHash": 451617150
+    },
+    "valueHash": 451617150,
+    "inputsHash": 451617150,
+    "millVersion": "1.1.2",
+    "millJvmVersion": "26",
+    "classLoaderSigHash": -175165649
+}

@@ -1,0 +1,7 @@
+{
+  "resolvedMvnDeps.super.javalib.JavaModule": {
+    "resolvedMvnDeps": {
+      "Task.Anon@34eea9(mill.javalib.bsp.BspJavaModule#bspBuildTargetScalacOptions)": {}
+    }
+  }
+}

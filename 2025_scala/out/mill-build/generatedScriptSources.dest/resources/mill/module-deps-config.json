@@ -1,0 +1,40 @@
+{
+  "": {
+    "yamlPath": "D:\\projectsrc\\adventofcode\\2025\\build.mill.yaml",
+    "moduleDeps": {
+      "deps": [],
+      "append": false
+    },
+    "compileModuleDeps": {
+      "deps": [],
+      "append": false
+    },
+    "runModuleDeps": {
+      "deps": [],
+      "append": false
+    },
+    "bomModuleDeps": {
+      "deps": [],
+      "append": false
+    }
+  },
+  "test": {
+    "yamlPath": "D:\\projectsrc\\adventofcode\\2025\\test\\package.mill.yaml",
+    "moduleDeps": {
+      "deps": [],
+      "append": false
+    },
+    "compileModuleDeps": {
+      "deps": [],
+      "append": false
+    },
+    "runModuleDeps": {
+      "deps": [],
+      "append": false
+    },
+    "bomModuleDeps": {
+      "deps": [],
+      "append": false
+    }
+  }
+}

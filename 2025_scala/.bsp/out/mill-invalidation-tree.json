@@ -1,0 +1,16 @@
+{
+  "mill.javalib.JvmWorkerModule/internalWorkerClassLoader": {
+    "mill.javalib.JvmWorkerModule/internalWorker": {
+      "compile": {
+        "bspBuildTargetCompileMerged": {
+          "Task.Anon@22cf869e(mill.javalib.JavaModule#bspBuildTargetCompile)": {}
+        }
+      }
+    }
+  },
+  "resolvedMvnDeps.super.javalib.JavaModule": {
+    "resolvedMvnDeps": {
+      "compileClasspath": {}
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+    "value": [
+        "ref:v0:86d0988e:D:\\projectsrc\\adventofcode\\2025\\src\\day01\\main.scala",
+        "ref:v0:208fc5d4:D:\\projectsrc\\adventofcode\\2025\\src\\day02\\main.scala",
+        "ref:v0:b43f1c9e:D:\\projectsrc\\adventofcode\\2025\\src\\day03\\main.scala",
+        "ref:v0:d7c293c1:D:\\projectsrc\\adventofcode\\2025\\src\\day04\\main.scala",
+        "ref:v0:3a88dce6:D:\\projectsrc\\adventofcode\\2025\\src\\input\\LoaderObj.scala"
+    ],
+    "valueHash": 526476847,
+    "inputsHash": -1926461844,
+    "millVersion": "1.1.2",
+    "millJvmVersion": "26",
+    "classLoaderSigHash": -175165649
+}

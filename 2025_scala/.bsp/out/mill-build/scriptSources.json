@@ -1,0 +1,11 @@
+{
+    "value": [
+        "ref:v0:d8a7b865:D:\\projectsrc\\adventofcode\\2025\\build.mill.yaml",
+        "ref:v0:726d20e9:D:\\projectsrc\\adventofcode\\2025\\test\\package.mill.yaml"
+    ],
+    "valueHash": -1545261580,
+    "inputsHash": 1673573608,
+    "millVersion": "1.1.2",
+    "millJvmVersion": "26",
+    "classLoaderSigHash": -1983333004
+}

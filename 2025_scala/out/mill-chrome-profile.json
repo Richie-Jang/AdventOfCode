@@ -1,0 +1,18 @@
+[
+{"ph":"B","name":"mill C:\\Users\\richi\\AppData\\Local\\Coursier\\data\\bin\\mill.bat shutdown","cat":"job","ts":128,"pid":1,"tid":1},
+{"ph":"C","name":"CPU Count","ts":396,"pid":1,"args":{"CPUS":12}},
+{"ph":"C","name":"CPU Load 0.0-1.0","ts":396,"pid":1,"args":{"load":0.026288258478906135}},
+{"ph":"B","name":"meta-level 0","cat":"job","ts":18142,"pid":1,"tid":1},
+{"ph":"B","name":"meta-level 1","cat":"job","ts":18232,"pid":1,"tid":1},
+{"ph":"B","name":"resolve shutdown","cat":"job","ts":39819,"pid":1,"tid":1},
+{"ph":"E","ts":50357,"pid":1,"tid":1},
+{"ph":"B","name":"planning","cat":"job","ts":50871,"pid":1,"tid":1},
+{"ph":"E","ts":55308,"pid":1,"tid":1},
+{"ph":"B","name":"execution","cat":"job","ts":55336,"pid":1,"tid":1},
+{"ph":"B","name":"shutdown","cat":"job","ts":55994,"pid":1,"tid":1},
+{"ph":"E","ts":60847,"pid":1,"tid":1},
+{"ph":"E","ts":60880,"pid":1,"tid":1},
+{"ph":"E","ts":61166,"pid":1,"tid":1},
+{"ph":"E","ts":61180,"pid":1,"tid":1},
+{"ph":"E","ts":62598,"pid":1,"tid":1}
+]

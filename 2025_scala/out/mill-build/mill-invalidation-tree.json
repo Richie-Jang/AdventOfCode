@@ -1,0 +1,98 @@
+{
+  "transitiveCoursierProjects": {},
+  "transitiveLocalClasspath": {},
+  "unmanagedClasspath": {},
+  "artifactTypes": {
+    "resolvedMvnDeps.super.javalib.JavaModule": {},
+    "resolvedRunMvnDeps": {}
+  },
+  "unmanagedClasspathExistenceCheck": {},
+  "bomMvnDeps": {},
+  "upstreamCompileOutput": {},
+  "checkGradleModules": {
+    "enablePluginScalacOptions": {},
+    "scalaCompilerBridge": {},
+    "scalaCompilerClasspath": {},
+    "scalacPluginClasspath": {}
+  },
+  "cliImports": {
+    "runMvnDeps": {}
+  },
+  "zincAuxiliaryClassFileExtensions.super.javalib.JavaModule": {},
+  "zincReportCachedProblems": {},
+  "compileMvnDeps": {},
+  "compileResources": {
+    "localCompileClasspath": {
+      "compileClasspath": {},
+      "localClasspath": {}
+    }
+  },
+  "depManagement": {},
+  "javacOptions": {
+    "compile": {
+      "codeSignatures": {},
+      "millBuildRootModuleResult": {}
+    }
+  },
+  "jvmId": {
+    "jvmVersion": {}
+  },
+  "jvmIndexVersion": {
+    "javaHome": {}
+  },
+  "localRunClasspath.super.RunModule": {
+    "localRunClasspath": {}
+  },
+  "mandatoryJavacOptions": {},
+  "mandatoryMvnDeps.super.meta.BootstrapRootModule": {
+    "mandatoryMvnDeps": {}
+  },
+  "mandatoryScalacOptions": {
+    "allScalacOptions": {}
+  },
+  "mill.javalib.CoursierConfigModule/coursierEnv": {
+    "mill.javalib.JvmWorkerModule/classpath": {
+      "mill.javalib.JvmWorkerModule/internalWorkerClassLoader": {}
+    },
+    "mill.javalib.JvmWorkerModule/internalWorker": {}
+  },
+  "mill.javalib.JvmWorkerModule/checkGradleModules": {},
+  "mill.javalib.JvmWorkerModule/repositories": {},
+  "mill.javalib.JvmWorkerModule/useFileLocks": {},
+  "mill.javalib.JvmWorkerModule/zincLogDebug": {},
+  "millVersion": {},
+  "mvnDeps": {},
+  "platformSuffix": {},
+  "repositories": {},
+  "resolvedDepsWarnNonPlatform": {},
+  "resources.super.javalib.JavaModule": {
+    "resources": {}
+  },
+  "runClasspath.super.RunModule": {
+    "runClasspath": {}
+  },
+  "scalaVersion": {
+    "resolvedMvnDeps": {},
+    "scalaLibraryMvnDeps": {},
+    "scalaOrganization": {},
+    "zincAuxiliaryClassFileExtensions": {}
+  },
+  "scalacOptions.super.scalalib.ScalaModule": {
+    "scalacOptions": {}
+  },
+  "scalacPluginMvnDeps": {},
+  "scriptSources": {
+    "allSourceFiles": {
+      "zincIncrementalCompilation": {}
+    },
+    "parseBuildFiles": {
+      "generatedScriptSources": {
+        "generatedSources": {}
+      }
+    },
+    "sources": {
+      "allSources": {}
+    }
+  },
+  "sources.super.javalib.JavaModule": {}
+}

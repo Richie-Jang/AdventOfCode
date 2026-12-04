@@ -1,0 +1,155 @@
+pid:3736 2026-02-22T21:24:25.1842762 [t1] running server in d:\projectsrc\adventofcode\2025\out\mill-daemon
+pid:3736 2026-02-22T21:24:25.2146181 [t1] acceptTimeout=Some(30 minutes)
+pid:3736 2026-02-22T21:24:25.2305959 [t1] server file locked
+pid:3736 2026-02-22T21:24:25.2616753 [t1] listening on port 2675
+pid:3736 2026-02-22T21:24:56.8900294 [t1] handling run for Socket[addr=/127.0.0.1,port=2677,localport=2675]
+pid:3736 2026-02-22T21:24:56.8965915 [t28] prepareConnection Socket[addr=/127.0.0.1,port=2677,localport=2675]
+pid:3736 2026-02-22T21:24:56.8989159 [t28] 1 active connections
+pid:3736 2026-02-22T21:24:56.9081614 [t29] handleConnection: starting RPC server
+pid:3736 2026-02-22T21:24:56.9521321 [t29] handleConnection: running RPC server
+pid:3736 2026-02-22T21:24:56.9542694 [t29] [MillDaemon-Socket[addr=/127.0.0.1,port=2677,localport=2675]] Initializing Mill RPC server... Waiting for the `initialize` message.
+pid:3736 2026-02-22T21:24:57.0235718 [t29] [MillDaemon-Socket[addr=/127.0.0.1,port=2677,localport=2675]] Initialized, waiting for messages.
+pid:3736 2026-02-22T21:24:58.6873075 [t29] [MillDaemon-Socket[addr=/127.0.0.1,port=2677,localport=2675]] Transport wire broken.
+pid:3736 2026-02-22T21:24:58.6883077 [t29] handleConnection: RPC server finished normally, exitCode=0
+pid:3736 2026-02-22T21:24:58.6903113 [t28] done=true, idle=true, lastClientAlive=true
+pid:3736 2026-02-22T21:24:58.6940785 [t28] 0 active connections
+pid:3736 2026-02-22T21:25:17.5577945 [t1] handling run for Socket[addr=/127.0.0.1,port=2678,localport=2675]
+pid:3736 2026-02-22T21:25:17.5588588 [t44] prepareConnection Socket[addr=/127.0.0.1,port=2678,localport=2675]
+pid:3736 2026-02-22T21:25:17.5609996 [t44] 1 active connections
+pid:3736 2026-02-22T21:25:17.5620439 [t45] handleConnection: starting RPC server
+pid:3736 2026-02-22T21:25:17.5631452 [t45] handleConnection: running RPC server
+pid:3736 2026-02-22T21:25:17.5631452 [t45] [MillDaemon-Socket[addr=/127.0.0.1,port=2678,localport=2675]] Initializing Mill RPC server... Waiting for the `initialize` message.
+pid:3736 2026-02-22T21:25:17.5644658 [t45] [MillDaemon-Socket[addr=/127.0.0.1,port=2678,localport=2675]] Initialized, waiting for messages.
+pid:3736 2026-02-22T21:25:18.4341633 [t45] [MillDaemon-Socket[addr=/127.0.0.1,port=2678,localport=2675]] Transport wire broken.
+pid:3736 2026-02-22T21:25:18.4341633 [t45] handleConnection: RPC server finished normally, exitCode=0
+pid:3736 2026-02-22T21:25:18.4352314 [t44] done=true, idle=true, lastClientAlive=false
+pid:3736 2026-02-22T21:25:18.4362316 [t44] 0 active connections
+pid:3736 2026-02-22T21:28:10.1124987 [t26] watchProcessIdFile: processId file missing: d:\projectsrc\adventofcode\2025\out\mill-daemon\processId
+pid:3736 2026-02-22T21:28:10.1150126 [t1] removing d:\projectsrc\adventofcode\2025\out\mill-daemon\socketPort
+pid:3736 2026-02-22T21:28:10.1150126 [t1] removed d:\projectsrc\adventofcode\2025\out\mill-daemon\socketPort
+pid:3736 2026-02-22T21:28:10.1150126 [t1] releasing daemonLock
+pid:3736 2026-02-22T21:28:10.1178175 [t1] daemonLock released
+pid:3736 2026-02-22T21:28:10.1178175 [t1] exiting server
+pid:13888 2026-02-22T21:28:12.8068563 [t2] running server in d:\projectsrc\adventofcode\2025\out\mill-daemon
+pid:13888 2026-02-22T21:28:12.8266566 [t2] acceptTimeout=Some(30 minutes)
+pid:13888 2026-02-22T21:28:12.8408131 [t2] server file locked
+pid:13888 2026-02-22T21:28:12.8778531 [t2] listening on port 2143
+pid:13888 2026-02-22T21:28:12.9014261 [t2] handling run for Socket[addr=/127.0.0.1,port=2144,localport=2143]
+pid:13888 2026-02-22T21:28:12.9074557 [t32] prepareConnection Socket[addr=/127.0.0.1,port=2144,localport=2143]
+pid:13888 2026-02-22T21:28:12.9116687 [t32] 1 active connections
+pid:13888 2026-02-22T21:28:12.9181238 [t33] handleConnection: starting RPC server
+pid:13888 2026-02-22T21:28:12.9726184 [t33] handleConnection: running RPC server
+pid:13888 2026-02-22T21:28:12.9751697 [t33] [MillDaemon-Socket[addr=/127.0.0.1,port=2144,localport=2143]] Initializing Mill RPC server... Waiting for the `initialize` message.
+pid:13888 2026-02-22T21:28:13.0985806 [t33] [MillDaemon-Socket[addr=/127.0.0.1,port=2144,localport=2143]] Initialized, waiting for messages.
+pid:13888 2026-02-22T21:28:38.6099732 [t33] [MillDaemon-Socket[addr=/127.0.0.1,port=2144,localport=2143]] Transport wire broken.
+pid:13888 2026-02-22T21:28:38.6099732 [t33] handleConnection: RPC server finished normally, exitCode=0
+pid:13888 2026-02-22T21:28:38.6261096 [t32] done=true, idle=true, lastClientAlive=true
+pid:13888 2026-02-22T21:28:38.6281229 [t32] 0 active connections
+pid:13888 2026-02-22T21:40:07.370387 [t2] handling run for Socket[addr=/127.0.0.1,port=11549,localport=2143]
+pid:13888 2026-02-22T21:40:07.370387 [t98] prepareConnection Socket[addr=/127.0.0.1,port=11549,localport=2143]
+pid:13888 2026-02-22T21:40:07.370387 [t98] 1 active connections
+pid:13888 2026-02-22T21:40:07.370387 [t99] handleConnection: starting RPC server
+pid:13888 2026-02-22T21:40:07.370387 [t99] handleConnection: running RPC server
+pid:13888 2026-02-22T21:40:07.370387 [t99] [MillDaemon-Socket[addr=/127.0.0.1,port=11549,localport=2143]] Initializing Mill RPC server... Waiting for the `initialize` message.
+pid:13888 2026-02-22T21:40:07.370387 [t99] [MillDaemon-Socket[addr=/127.0.0.1,port=11549,localport=2143]] Initialized, waiting for messages.
+pid:13888 2026-02-22T21:40:07.8473172 [t99] [MillDaemon-Socket[addr=/127.0.0.1,port=11549,localport=2143]] Transport wire broken.
+pid:13888 2026-02-22T21:40:07.8590258 [t99] handleConnection: RPC server finished normally, exitCode=1
+pid:13888 2026-02-22T21:40:07.8630485 [t98] done=true, idle=true, lastClientAlive=true
+pid:13888 2026-02-22T21:40:07.8630485 [t98] 0 active connections
+pid:13888 2026-02-22T21:40:15.1951316 [t2] handling run for Socket[addr=/127.0.0.1,port=11550,localport=2143]
+pid:13888 2026-02-22T21:40:15.1951316 [t120] prepareConnection Socket[addr=/127.0.0.1,port=11550,localport=2143]
+pid:13888 2026-02-22T21:40:15.1951316 [t120] 1 active connections
+pid:13888 2026-02-22T21:40:15.1951316 [t121] handleConnection: starting RPC server
+pid:13888 2026-02-22T21:40:15.1951316 [t121] handleConnection: running RPC server
+pid:13888 2026-02-22T21:40:15.1951316 [t121] [MillDaemon-Socket[addr=/127.0.0.1,port=11550,localport=2143]] Initializing Mill RPC server... Waiting for the `initialize` message.
+pid:13888 2026-02-22T21:40:15.1951316 [t121] [MillDaemon-Socket[addr=/127.0.0.1,port=11550,localport=2143]] Initialized, waiting for messages.
+pid:13888 2026-02-22T21:40:15.479995 [t121] [MillDaemon-Socket[addr=/127.0.0.1,port=11550,localport=2143]] Transport wire broken.
+pid:13888 2026-02-22T21:40:15.4867878 [t121] handleConnection: RPC server finished normally, exitCode=0
+pid:13888 2026-02-22T21:40:15.4951073 [t120] done=true, idle=true, lastClientAlive=true
+pid:13888 2026-02-22T21:40:15.4971196 [t120] 0 active connections
+pid:13888 2026-02-22T21:41:23.3109461 [t2] handling run for Socket[addr=/127.0.0.1,port=11551,localport=2143]
+pid:13888 2026-02-22T21:41:23.3129619 [t142] prepareConnection Socket[addr=/127.0.0.1,port=11551,localport=2143]
+pid:13888 2026-02-22T21:41:23.3129619 [t142] 1 active connections
+pid:13888 2026-02-22T21:41:23.3129619 [t143] handleConnection: starting RPC server
+pid:13888 2026-02-22T21:41:23.3129619 [t143] handleConnection: running RPC server
+pid:13888 2026-02-22T21:41:23.3129619 [t143] [MillDaemon-Socket[addr=/127.0.0.1,port=11551,localport=2143]] Initializing Mill RPC server... Waiting for the `initialize` message.
+pid:13888 2026-02-22T21:41:23.3154851 [t143] [MillDaemon-Socket[addr=/127.0.0.1,port=11551,localport=2143]] Initialized, waiting for messages.
+pid:13888 2026-02-22T21:41:23.5458609 [t143] [MillDaemon-Socket[addr=/127.0.0.1,port=11551,localport=2143]] Transport wire broken.
+pid:13888 2026-02-22T21:41:23.5478702 [t143] handleConnection: RPC server finished normally, exitCode=0
+pid:13888 2026-02-22T21:41:23.5661005 [t142] done=true, idle=true, lastClientAlive=true
+pid:13888 2026-02-22T21:41:23.5661005 [t142] 0 active connections
+pid:13888 2026-02-22T21:42:57.3327783 [t2] handling run for Socket[addr=/127.0.0.1,port=4471,localport=2143]
+pid:13888 2026-02-22T21:42:57.3327783 [t164] prepareConnection Socket[addr=/127.0.0.1,port=4471,localport=2143]
+pid:13888 2026-02-22T21:42:57.3347884 [t164] 1 active connections
+pid:13888 2026-02-22T21:42:57.3347884 [t165] handleConnection: starting RPC server
+pid:13888 2026-02-22T21:42:57.3367988 [t165] handleConnection: running RPC server
+pid:13888 2026-02-22T21:42:57.3367988 [t165] [MillDaemon-Socket[addr=/127.0.0.1,port=4471,localport=2143]] Initializing Mill RPC server... Waiting for the `initialize` message.
+pid:13888 2026-02-22T21:42:57.3367988 [t165] [MillDaemon-Socket[addr=/127.0.0.1,port=4471,localport=2143]] Initialized, waiting for messages.
+pid:13888 2026-02-22T21:42:57.3459423 [t165] [MillDaemon-Socket[addr=/127.0.0.1,port=4471,localport=2143]] Transport wire broken.
+pid:13888 2026-02-22T21:42:57.3459423 [t165] handleConnection: RPC server finished normally, exitCode=0
+pid:13888 2026-02-22T21:42:57.3617697 [t164] done=true, idle=true, lastClientAlive=true
+pid:13888 2026-02-22T21:42:57.3617697 [t164] 0 active connections
+pid:13888 2026-02-22T21:43:08.8595231 [t2] handling run for Socket[addr=/127.0.0.1,port=4482,localport=2143]
+pid:13888 2026-02-22T21:43:08.8615437 [t166] prepareConnection Socket[addr=/127.0.0.1,port=4482,localport=2143]
+pid:13888 2026-02-22T21:43:08.8635571 [t166] 1 active connections
+pid:13888 2026-02-22T21:43:08.8655692 [t167] handleConnection: starting RPC server
+pid:13888 2026-02-22T21:43:08.8655692 [t167] handleConnection: running RPC server
+pid:13888 2026-02-22T21:43:08.8675783 [t167] [MillDaemon-Socket[addr=/127.0.0.1,port=4482,localport=2143]] Initializing Mill RPC server... Waiting for the `initialize` message.
+pid:13888 2026-02-22T21:43:08.8675783 [t167] [MillDaemon-Socket[addr=/127.0.0.1,port=4482,localport=2143]] Initialized, waiting for messages.
+pid:13888 2026-02-22T21:43:08.8716414 [t167] [MillDaemon-Socket[addr=/127.0.0.1,port=4482,localport=2143]] Transport wire broken.
+pid:13888 2026-02-22T21:43:08.8716414 [t167] handleConnection: RPC server finished normally, exitCode=0
+pid:13888 2026-02-22T21:43:08.8851014 [t166] done=true, idle=true, lastClientAlive=true
+pid:13888 2026-02-22T21:43:08.8851014 [t166] 0 active connections
+pid:13888 2026-02-22T21:48:56.7448394 [t2] handling run for Socket[addr=/127.0.0.1,port=12157,localport=2143]
+pid:13888 2026-02-22T21:48:56.7468493 [t168] prepareConnection Socket[addr=/127.0.0.1,port=12157,localport=2143]
+pid:13888 2026-02-22T21:48:56.7468493 [t168] 1 active connections
+pid:13888 2026-02-22T21:48:56.7468493 [t169] handleConnection: starting RPC server
+pid:13888 2026-02-22T21:48:56.7489956 [t169] handleConnection: running RPC server
+pid:13888 2026-02-22T21:48:56.7489956 [t169] [MillDaemon-Socket[addr=/127.0.0.1,port=12157,localport=2143]] Initializing Mill RPC server... Waiting for the `initialize` message.
+pid:13888 2026-02-22T21:48:56.7489956 [t169] [MillDaemon-Socket[addr=/127.0.0.1,port=12157,localport=2143]] Initialized, waiting for messages.
+pid:13888 2026-02-22T21:48:56.8073245 [t169] deferredStopServer: storing shutdown request (reason=`shutdown` command received, exitCode=0)
+pid:13888 2026-02-22T21:48:56.8133499 [t169] handleConnection: executing deferred shutdown (reason=`shutdown` command received, exitCode=0)
+pid:13888 2026-02-22T21:48:56.816084 [t169] `systemExit` invoked (`shutdown` command received), ending connection and shutting down server with exit code 0
+pid:13888 2026-02-22T21:48:56.816084 [t169] closing 0 other connection(s)
+pid:13888 2026-02-22T21:48:56.818096 [t2] removing d:\projectsrc\adventofcode\2025\out\mill-daemon\socketPort
+pid:13888 2026-02-22T21:48:56.818096 [t2] removed d:\projectsrc\adventofcode\2025\out\mill-daemon\socketPort
+pid:13888 2026-02-22T21:48:56.8201052 [t2] releasing daemonLock
+pid:13888 2026-02-22T21:48:56.8201052 [t2] daemonLock released
+pid:13888 2026-02-22T21:48:56.8201052 [t2] exiting server
+pid:13888 2026-02-22T21:48:56.8230575 [t168] done=true, idle=true, lastClientAlive=true
+pid:17588 2026-03-03T00:00:10.0065324 [t2] running server in D:\projectsrc\adventofcode\2025\out\mill-daemon
+pid:17588 2026-03-03T00:00:10.0346823 [t2] acceptTimeout=Some(30 minutes)
+pid:17588 2026-03-03T00:00:10.0663529 [t2] server file locked
+pid:17588 2026-03-03T00:00:10.1064077 [t2] listening on port 6862
+pid:17588 2026-03-03T00:01:15.4695535 [t2] handling run for Socket[addr=/127.0.0.1,port=13336,localport=6862]
+pid:17588 2026-03-03T00:01:15.4775634 [t32] prepareConnection Socket[addr=/127.0.0.1,port=13336,localport=6862]
+pid:17588 2026-03-03T00:01:15.4795725 [t32] 1 active connections
+pid:17588 2026-03-03T00:01:15.4966461 [t33] handleConnection: starting RPC server
+pid:17588 2026-03-03T00:01:15.5965665 [t33] handleConnection: running RPC server
+pid:17588 2026-03-03T00:01:15.5985754 [t33] [MillDaemon-Socket[addr=/127.0.0.1,port=13336,localport=6862]] Initializing Mill RPC server... Waiting for the `initialize` message.
+pid:17588 2026-03-03T00:01:15.7456682 [t33] [MillDaemon-Socket[addr=/127.0.0.1,port=13336,localport=6862]] Initialized, waiting for messages.
+pid:17588 2026-03-03T00:01:34.6446453 [t33] [MillDaemon-Socket[addr=/127.0.0.1,port=13336,localport=6862]] Transport wire broken.
+pid:17588 2026-03-03T00:01:34.6446453 [t33] handleConnection: RPC server finished normally, exitCode=0
+pid:17588 2026-03-03T00:01:34.6606901 [t32] done=true, idle=true, lastClientAlive=true
+pid:17588 2026-03-03T00:01:34.6606901 [t32] 0 active connections
+pid:17588 2026-03-03T00:03:21.2019122 [t2] handling run for Socket[addr=/127.0.0.1,port=14996,localport=6862]
+pid:17588 2026-03-03T00:03:21.2059265 [t82] prepareConnection Socket[addr=/127.0.0.1,port=14996,localport=6862]
+pid:17588 2026-03-03T00:03:21.2059265 [t82] 1 active connections
+pid:17588 2026-03-03T00:03:21.2059265 [t83] handleConnection: starting RPC server
+pid:17588 2026-03-03T00:03:21.209357 [t83] handleConnection: running RPC server
+pid:17588 2026-03-03T00:03:21.209357 [t83] [MillDaemon-Socket[addr=/127.0.0.1,port=14996,localport=6862]] Initializing Mill RPC server... Waiting for the `initialize` message.
+pid:17588 2026-03-03T00:03:21.209357 [t83] [MillDaemon-Socket[addr=/127.0.0.1,port=14996,localport=6862]] Initialized, waiting for messages.
+pid:17588 2026-03-03T00:03:21.2810126 [t83] deferredStopServer: storing shutdown request (reason=`shutdown` command received, exitCode=0)
+pid:17588 2026-03-03T00:03:21.2870358 [t83] handleConnection: executing deferred shutdown (reason=`shutdown` command received, exitCode=0)
+pid:17588 2026-03-03T00:03:21.2870358 [t83] `systemExit` invoked (`shutdown` command received), ending connection and shutting down server with exit code 0
+pid:17588 2026-03-03T00:03:21.2890427 [t83] closing 0 other connection(s)
+pid:17588 2026-03-03T00:03:21.2910488 [t2] removing D:\projectsrc\adventofcode\2025\out\mill-daemon\socketPort
+pid:17588 2026-03-03T00:03:21.2910488 [t2] removed D:\projectsrc\adventofcode\2025\out\mill-daemon\socketPort
+pid:17588 2026-03-03T00:03:21.2910488 [t2] releasing daemonLock
+pid:17588 2026-03-03T00:03:21.2930552 [t2] daemonLock released
+pid:17588 2026-03-03T00:03:21.2930552 [t2] exiting server
+pid:17588 2026-03-03T00:03:21.2968095 [t82] done=true, idle=true, lastClientAlive=true
+pid:13128 2026-04-06T16:24:04.5863759 [t3] running server in D:\projectsrc\adventofcode\2025\out\mill-daemon
+pid:13128 2026-04-06T16:24:04.7407377 [t3] acceptTimeout=Some(30 minutes)
+pid:13128 2026-04-06T16:24:04.8197394 [t3] server file locked
+pid:13128 2026-04-06T16:24:04.8729052 [t3] listening on port 2880

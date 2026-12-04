@@ -1,0 +1,10 @@
+{
+    "value": [
+        "com.lihaoyi::utest:0.9.1"
+    ],
+    "valueHash": -508571666,
+    "inputsHash": -693818768,
+    "millVersion": "1.1.2",
+    "millJvmVersion": "26",
+    "classLoaderSigHash": -175165649
+}

@@ -1,0 +1,15 @@
+{
+    "value": [
+        "**/src/",
+        "**/src-*/",
+        "**/resources/",
+        "**/out/",
+        "**/.bsp/mill-bsp-out/",
+        "**/target/"
+    ],
+    "valueHash": 595414710,
+    "inputsHash": 115612593,
+    "millVersion": "1.1.2",
+    "millJvmVersion": "26",
+    "classLoaderSigHash": -1983333004
+}

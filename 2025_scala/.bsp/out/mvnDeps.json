@@ -1,0 +1,12 @@
+{
+    "value": [
+        "com.lihaoyi::scalatags:0.13.1",
+        "com.lihaoyi::mainargs:0.7.8",
+        "com.softwaremill.ox::core:1.0.4"
+    ],
+    "valueHash": 1501976478,
+    "inputsHash": -1108337399,
+    "millVersion": "1.1.2",
+    "millJvmVersion": "26",
+    "classLoaderSigHash": -175165649
+}

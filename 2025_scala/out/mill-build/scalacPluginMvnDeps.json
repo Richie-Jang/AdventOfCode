@@ -1,0 +1,11 @@
+{
+    "value": [
+        "com.lihaoyi:::scalac-mill-moduledefs-plugin:0.13.1;exclude=com.lihaoyi:sourcecode_3",
+        "com.lihaoyi:::mill-runner-autooverride-plugin:1.1.2;exclude=com.lihaoyi:sourcecode_3"
+    ],
+    "valueHash": 465883063,
+    "inputsHash": -972674511,
+    "millVersion": "1.1.2",
+    "millJvmVersion": "25.0.2",
+    "classLoaderSigHash": -1983333004
+}

@@ -1,0 +1,77 @@
+{
+  "Task.Anon@22cf869e(mill.javalib.JavaModule#bspBuildTargetCompile)": {
+    "bspBuildTargetCompileMerged": {
+      "compile": {
+        "scalaVersion": {},
+        "javacOptions": {},
+        "mandatoryJavacOptions": {},
+        "mill.javalib.JvmWorkerModule/internalWorker": {
+          "mill.javalib.CoursierConfigModule/coursierEnv": {},
+          "mill.javalib.JvmWorkerModule/repositories": {},
+          "mill.javalib.JvmWorkerModule/checkGradleModules": {},
+          "mill.javalib.JvmWorkerModule/classpath": {},
+          "mill.javalib.JvmWorkerModule/internalWorkerClassLoader": {},
+          "mill.javalib.JvmWorkerModule/zincLogDebug": {},
+          "mill.javalib.JvmWorkerModule/useFileLocks": {}
+        },
+        "upstreamCompileOutput": {},
+        "allSourceFiles": {
+          "allSources": {
+            "sources": {},
+            "generatedSources": {}
+          }
+        },
+        "scalaOrganization": {},
+        "compileClasspath": {
+          "resolvedMvnDeps": {
+            "resolvedMvnDeps.super.javalib.JavaModule": {
+              "resolvedDepsWarnNonPlatform": {},
+              "mvnDeps": {},
+              "mandatoryMvnDeps": {
+                "mandatoryMvnDeps.super.javalib.JavaModule": {}
+              },
+              "compileMvnDeps": {},
+              "runMvnDeps": {},
+              "bomMvnDeps": {},
+              "depManagement": {},
+              "transitiveCoursierProjects": {},
+              "artifactTypes": {}
+            }
+          },
+          "localCompileClasspath": {
+            "unmanagedClasspath": {},
+            "unmanagedClasspathExistenceCheck": {},
+            "compileResources": {}
+          }
+        },
+        "allScalacOptions": {
+          "mandatoryScalacOptions": {},
+          "enablePluginScalacOptions": {},
+          "scalacOptions": {}
+        },
+        "scalaCompilerClasspath": {
+          "platformSuffix": {},
+          "scalaLibraryMvnDeps": {},
+          "repositories": {},
+          "checkGradleModules": {}
+        },
+        "scalacPluginClasspath": {
+          "scalacPluginMvnDeps": {}
+        },
+        "scalaCompilerBridge": {},
+        "zincIncrementalCompilation": {},
+        "zincAuxiliaryClassFileExtensions": {
+          "zincAuxiliaryClassFileExtensions.super.javalib.JavaModule": {}
+        },
+        "javaHome": {
+          "jvmVersion": {
+            "jvmId": {}
+          },
+          "jvmIndexVersion": {}
+        },
+        "zincReportCachedProblems": {}
+      },
+      "resources": {}
+    }
+  }
+}

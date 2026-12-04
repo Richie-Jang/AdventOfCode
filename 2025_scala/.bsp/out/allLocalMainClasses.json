@@ -1,0 +1,14 @@
+{
+    "value": [
+        "day01.part1",
+        "day01.part2",
+        "day02.solve_day02",
+        "day03.day03_solve",
+        "day04.day04_solve"
+    ],
+    "valueHash": 177569781,
+    "inputsHash": -1298443662,
+    "millVersion": "1.1.2",
+    "millJvmVersion": "25.0.2",
+    "classLoaderSigHash": -175165649
+}

@@ -1,0 +1,21 @@
+{
+    "value": [
+        "qref:v1:479d0f12:C:\\Users\\richi\\AppData\\Local\\Coursier\\cache\\v1\\https\\repo1.maven.org\\maven2\\com\\lihaoyi\\scalac-mill-moduledefs-plugin_3.8.1\\0.13.1\\scalac-mill-moduledefs-plugin_3.8.1-0.13.1.jar",
+        "qref:v1:cb0a2e9b:C:\\Users\\richi\\AppData\\Local\\Coursier\\cache\\v1\\https\\repo1.maven.org\\maven2\\com\\lihaoyi\\mill-runner-autooverride-plugin_3.8.1\\1.1.2\\mill-runner-autooverride-plugin_3.8.1-1.1.2.jar",
+        "qref:v1:947bbfee:C:\\Users\\richi\\AppData\\Local\\Coursier\\cache\\v1\\https\\repo1.maven.org\\maven2\\org\\scala-lang\\scala3-compiler_3\\3.8.1\\scala3-compiler_3-3.8.1.jar",
+        "qref:v1:4dc7d57a:C:\\Users\\richi\\AppData\\Local\\Coursier\\cache\\v1\\https\\repo1.maven.org\\maven2\\org\\scala-lang\\scala3-library_3\\3.8.1\\scala3-library_3-3.8.1.jar",
+        "qref:v1:067a3ac5:C:\\Users\\richi\\AppData\\Local\\Coursier\\cache\\v1\\https\\repo1.maven.org\\maven2\\com\\lihaoyi\\mill-moduledefs_3\\0.13.1\\mill-moduledefs_3-0.13.1.jar",
+        "qref:v1:6c3ce8db:C:\\Users\\richi\\AppData\\Local\\Coursier\\cache\\v1\\https\\repo1.maven.org\\maven2\\org\\scala-lang\\scala-library\\3.8.1\\scala-library-3.8.1.jar",
+        "qref:v1:8305645c:C:\\Users\\richi\\AppData\\Local\\Coursier\\cache\\v1\\https\\repo1.maven.org\\maven2\\com\\lihaoyi\\unroll-annotation_3\\0.2.0\\unroll-annotation_3-0.2.0.jar",
+        "qref:v1:0a39f078:C:\\Users\\richi\\AppData\\Local\\Coursier\\cache\\v1\\https\\repo1.maven.org\\maven2\\org\\scala-lang\\scala3-interfaces\\3.8.1\\scala3-interfaces-3.8.1.jar",
+        "qref:v1:471b17e6:C:\\Users\\richi\\AppData\\Local\\Coursier\\cache\\v1\\https\\repo1.maven.org\\maven2\\org\\scala-lang\\tasty-core_3\\3.8.1\\tasty-core_3-3.8.1.jar",
+        "qref:v1:7f0b4cc6:C:\\Users\\richi\\AppData\\Local\\Coursier\\cache\\v1\\https\\repo1.maven.org\\maven2\\org\\scala-lang\\modules\\scala-asm\\9.9.0-scala-1\\scala-asm-9.9.0-scala-1.jar",
+        "qref:v1:eea136b5:C:\\Users\\richi\\AppData\\Local\\Coursier\\cache\\v1\\https\\repo1.maven.org\\maven2\\org\\scala-sbt\\compiler-interface\\1.10.7\\compiler-interface-1.10.7.jar",
+        "qref:v1:c565d63c:C:\\Users\\richi\\AppData\\Local\\Coursier\\cache\\v1\\https\\repo1.maven.org\\maven2\\org\\scala-sbt\\util-interface\\1.10.7\\util-interface-1.10.7.jar"
+    ],
+    "valueHash": 1487310340,
+    "inputsHash": 1212791107,
+    "millVersion": "1.1.2",
+    "millJvmVersion": "26",
+    "classLoaderSigHash": -1983333004
+}
