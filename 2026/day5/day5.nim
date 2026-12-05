@@ -1,4 +1,4 @@
-import std/[strutils, sequtils, algorithm, options]
+import std/[strutils, sequtils, algorithm, sets, options]
 import regex
 
 type
@@ -20,7 +20,7 @@ type
     of akBack:
       discard
 
-method operate(act: Action, preval: int): int =
+method operate(act: Action, preval: int): int {.base.} =
   case act.kind
   of akNum:
     if preval == 0: return act.val
@@ -78,4 +78,28 @@ proc solve_part1() =
   res = res.filterIt(it != 0).deduplicate().sorted()
   echo res.foldl(a+b)
 
-solve_part1()
+#solve_part1()
+
+proc solve_part2() =
+
+  let inps = r"[1] [6] [*7] [*6] [/3] [0->7] [1->9] [oct] [bksp]".splitWhitespace.mapIt(parse_data(it)).filterIt(it.isSome)
+    .mapIt(it.get)
+
+  var res_set = initHashSet[int]()
+  res_set.incl(0)
+  var stack = @[0]
+
+  while stack.len > 0:
+    let starter = stack.pop()
+    for i in inps:
+      let v = operate(i, starter)
+      if v > 9999: continue
+      if v notin res_set:
+        res_set.incl(v)
+        stack.add(v)
+
+  let res = res_set.toSeq.foldl(a+b)
+  echo res
+#
+
+solve_part2()
