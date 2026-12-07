@@ -49,7 +49,7 @@ proc search_rect_with_angle(sy: int, sx: int, grid: seq[seq[int]], sets: var Has
   # ck3 : -y+x, x+y
   let w = grid[0].len
   let h = grid.len
-
+  
   proc bound_check(x,y: int): bool =
     if x < 0 or x >= w: return false
     if y < 0 or y >= h: return false
